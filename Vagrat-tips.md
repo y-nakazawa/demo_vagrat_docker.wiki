@@ -17,3 +17,4 @@ VMWare上でVagrant起動して以下のようなエラーになった場合
 CPUの仮想設定を見直してみる
 ![](https://www.dropbox.com/s/9e8jqqap7h66ht7/vagrant_error01.png?dl=0)
 ![スクショ](https://www.dropbox.com/s/9e8jqqap7h66ht7/vagrant_error01.png?dl=0)
+![](https://www.dropbox.com/s/9e8jqqap7h66ht7/vagrant_error01.png?dl=0)
