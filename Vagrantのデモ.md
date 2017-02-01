@@ -10,3 +10,8 @@ https://www.virtualbox.org/wiki/Downloads
 ### boxの取得
 http://www.vagrantbox.es
 CentOS 6.7 x64 (Minimal, Puppet 4.2.3, Guest Additions 4.3.30)[notes]
+
+**Windowsの場合**
+SSHクライアントのインストール（別のものがあればOK）
+
+http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
