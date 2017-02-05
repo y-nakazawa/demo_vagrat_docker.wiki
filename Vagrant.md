@@ -15,3 +15,5 @@ CentOS 6.7 x64 (Minimal, Puppet 4.2.3, Guest Additions 4.3.30)[notes]
 SSHクライアントのインストール（別のものがあればOK）
 
 http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+
+**tips**
