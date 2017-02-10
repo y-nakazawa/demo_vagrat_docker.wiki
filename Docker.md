@@ -30,3 +30,12 @@ https://hub.docker.com
 
 　`$ docker run -i -t nginx /bin/bash`
 
+### DockerFileからDockerイメージをビルドし起動する
+
+１．DockerFileを作成する
+
+> FROM nginx　<br/>
+> MAINTAINER XXXXX <[メアド]><br/>
+> ADD index.html /usr/share/nginx/html/
+
+
