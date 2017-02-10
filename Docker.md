@@ -40,11 +40,11 @@ https://hub.docker.com
 
 ２．ビルド
 
-$ docker build -t イメージ名:[バージョン] [DockerFileのパス]
+　$ docker build -t イメージ名:[バージョン] [DockerFileのパス]
 
 `$ docker build -t nakazawa-demo/nginx:1.0 .`
 
 3.コンテナ起動
 
-`$ docker run -p 8000:80 -d nakazawa-demo/nginx:1.0`
+　`$ docker run -p 8000:80 -d nakazawa-demo/nginx:1.0`
 
