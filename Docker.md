@@ -10,12 +10,23 @@ https://hub.docker.com
 ### nginxイメージをDockerHubから取得し起動する
 １．Dockerを起動する
 
-２．イメージの取得
+２．コンテナイメージの取得
 
 　`$ docker pull nginx`
 
-３．イメージの起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
+３．コンテナ起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
 
 　`$ docker run -p 8000:80 -d nginx`
 
 ４．[http://127.0.0.1:8080](http://127.0.0.1:8080)　でブラウザよりアクセス
+
+５．コンテナの状態とコンテナ停止
+
+　`$ docker stats`
+
+　`$ docker stop [コンテナID]`
+
+６．コンテナの中に入りbashで操作
+
+　`$ docker run -i -t nginx /bin/bash`
+
