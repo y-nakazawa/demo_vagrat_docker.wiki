@@ -12,3 +12,7 @@ https://hub.docker.com
 1. イメージの取得
 
 `$ docker pull nginx`
+
+1. イメージの起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
+
+`$ docker run -p 8000:80 -d syati:nginx
