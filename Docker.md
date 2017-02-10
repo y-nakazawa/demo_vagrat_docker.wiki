@@ -32,7 +32,7 @@ https://hub.docker.com
 
 ### DockerFileからDockerイメージをビルドし起動する
 
-１．DockerFileを作成する
+１．DockerFileを作成する(index.htmlを書き換える)
 
 > FROM nginx　<br/>
 > MAINTAINER XXXXX <[メアド]><br/>
