@@ -16,3 +16,5 @@ https://hub.docker.com
 1. イメージの起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
 
 `$ docker run -p 8000:80 -d nginx`
+
+1. http://127.0.0.1:8080　でブラウザよりアクセス
