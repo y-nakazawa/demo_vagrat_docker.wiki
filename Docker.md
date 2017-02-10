@@ -8,13 +8,14 @@ https://www.docker.com/products/overview
 https://hub.docker.com
 
 ### nginxイメージをDockerHubから取得し起動する
-1. Dockerを起動する
-2. イメージの取得
+１．Dockerを起動する
 
-`$ docker pull nginx`
+２．イメージの取得
 
-3. イメージの起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
+　`$ docker pull nginx`
 
-`$ docker run -p 8000:80 -d nginx`
+３．イメージの起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
 
-4. [http://127.0.0.1:8080](http://127.0.0.1:8080)　でブラウザよりアクセス
+　`$ docker run -p 8000:80 -d nginx`
+
+４．[http://127.0.0.1:8080](http://127.0.0.1:8080)　でブラウザよりアクセス
