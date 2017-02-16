@@ -34,6 +34,14 @@ https://hub.docker.com
 
 　`$ docker run -i -t nginx /bin/bash`
 
+8.実行中のコンテナに入りbashで操作
+
+　`$ docker exec -t -i [コンテナID] /bin/bash`
+
+9.作業内容のコミット
+
+　`$ docker commit [コンテナID/コンテナ名] [リポジトリ名]:[タグ]`
+
 ### DockerFileからDockerイメージをビルドし起動する
 
 １．DockerFileを作成する(index.htmlを書き換える)
