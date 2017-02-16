@@ -22,11 +22,15 @@ https://hub.docker.com
 
 ５．コンテナの状態とコンテナ停止
 
-　`$ docker stats`
+　`$ docker ps`
 
 　`$ docker stop [コンテナID]`
 
-６．コンテナの中に入りbashで操作
+6.ホストの状態
+
+　`$ docker stats`
+
+7．コンテナの中に入りbashで操作
 
 　`$ docker run -i -t nginx /bin/bash`
 
