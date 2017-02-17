@@ -14,7 +14,7 @@ https://hub.docker.com
 
 　`$ docker pull nginx`
 
-３．コンテナ起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
+３．コンテナ起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする / --name コンテナ名)
 
 　`$ docker run -p 8000:80 -d --name nginx nginx`
 
@@ -36,7 +36,7 @@ https://hub.docker.com
 
 8.実行中のコンテナに入りbashで操作
 
-　`$ docker exec -t -i [コンテナID] /bin/bash`
+　`$ docker exec -t -i [コンテナID/コンテナ名] /bin/bash`
 
 9.作業内容のコミット
 
@@ -59,4 +59,3 @@ $ docker build -t イメージ名:[バージョン] [DockerFileのパス]
 3.コンテナ起動
 
 　`$ docker run -p 8000:80 -d nakazawa-demo/nginx:1.0`
-
