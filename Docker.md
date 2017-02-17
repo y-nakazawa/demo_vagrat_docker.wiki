@@ -16,7 +16,7 @@ https://hub.docker.com
 
 ３．コンテナ起動(-p xxxx:yyyy ポートxxxxは、外部向け yyyyへフォワードする)
 
-　`$ docker run -p 8000:80 -d nginx`
+　`$ docker run -p 8000:80 -d --name nginx nginx`
 
 ４．[http://127.0.0.1:8080](http://127.0.0.1:8080)　でブラウザよりアクセス
 
